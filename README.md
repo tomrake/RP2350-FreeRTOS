@@ -1,13 +1,13 @@
-# RP2040-FreeRTOS Template 1.6.0
+# RP2350-FreeRTOS Template 1.6.0
 
-This repo contains my base project for [FreeRTOS](https://freertos.org/) on the [Raspberry Pi RP2040 microcontroller](https://www.raspberrypi.com/products/rp2040/). It can be run as a demo and then used as the basis of a new project.
+This repo contains my base project for [FreeRTOS](https://freertos.org/) on the [Raspberry Pi RP2350 microcontroller](https://www.raspberrypi.com/products/rp2350/). It can be run as a demo and then used as the basis of a new project.
 
 More details [in this blog post](https://blog.smittytone.net/2022/02/24/how-to-use-freertos-with-the-raspberry-pi-pico/).
 
 ## Project Structure
 
 ```
-/RP2040-FreeRTOS
+/RP2350-FreeRTOS
 |
 |___/App-Template           // Application 1 (FreeRTOS template) source code (C)
 |   |___CMakeLists.txt      // Application-level CMake config file
@@ -33,8 +33,8 @@ More details [in this blog post](https://blog.smittytone.net/2022/02/24/how-to-u
 |___pico_sdk_import.cmake   // Raspberry Pi Pico SDK CMake import script
 |___deploy.sh               // Build-and-deploy shell script
 |
-|___rp2040.code-workspace   // Visual Studio Code workspace
-|___rp2040.xcworkspace      // Xcode workspace
+|___rp2350.code-workspace   // Visual Studio Code workspace
+|___rp2350.xcworkspace      // Xcode workspace
 |
 |___README.md
 |___LICENSE.md
@@ -42,12 +42,12 @@ More details [in this blog post](https://blog.smittytone.net/2022/02/24/how-to-u
 
 ## Prerequisites
 
-To use the code in this repo, your system must be set up for RP2040 C/C++ development. See [this blog post of mine](https://blog.smittytone.net/2021/02/02/program-raspberry-pi-pico-c-mac/) for setup details.
+To use the code in this repo, your system must be set up for RP2350 C/C++ development. See [this blog post of mine](https://blog.smittytone.net/2021/02/02/program-raspberry-pi-pico-c-mac/) for setup details.
 
 ## Usage
 
-1. Clone the repo: `git clone https://github.com/smittytone/RP2040-FreeRTOS`.
-1. Enter the repo: `cd RP2040-FreeRTOS`.
+1. Clone the repo: `git clone https://github.com/smittytone/RP2350-FreeRTOS`.
+1. Enter the repo: `cd RP2350-FreeRTOS`.
 1. Install the submodules: `git submodule update --init`. **Important** Do not use `--recursive`: you do not want to update FreeRTOS.
 1. Fully install the Pico SDK: `cd pico-sdk && git submodule update --init && cd ..`
 1. Optionally, edit `CMakeLists.txt` and `/<Application>/CMakeLists.txt` to rename the project.
@@ -78,8 +78,8 @@ export PICO_BOARD=pico
 Additionally, issue these commands:
 
 ```shell
-export PICOTOOL_FETCH_FROM_GIT_PATH=/path/to/RP2040-FreeRTOS/tools
-mdkir /path/to/RP2040-FreeRTOS/tools
+export PICOTOOL_FETCH_FROM_GIT_PATH=/path/to/RP2350-FreeRTOS/tools
+mdkir /path/to/RP2350-FreeRTOS/tools
 ```
 **Note** If you have updated from a previous version of the this repo, I recommend deleting your build folder and re-running the build process from Step 6, above.
 

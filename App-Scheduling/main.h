@@ -1,5 +1,5 @@
 /**
- * RP2040 FreeRTOS Template - App #2
+ * RP2350 FreeRTOS Template - App #2
  *
  * @copyright 2025, Tony Smith (@smittytone)
  * @version   1.6.0

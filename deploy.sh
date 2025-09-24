@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Deploy compiled firmware to RP2040-based board
+# Deploy compiled firmware to RP2350-based board
 #
 # Usage:
 #   ./deploy.sh {path/to/device} {path/to/uf2}

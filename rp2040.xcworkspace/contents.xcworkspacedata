@@ -3,7 +3,7 @@
    version = "1.0">
    <Group
       location = "group:"
-      name = "RP2040">
+      name = "RP2350">
       <Group
          location = "group:App-Template"
          name = "App-Template">

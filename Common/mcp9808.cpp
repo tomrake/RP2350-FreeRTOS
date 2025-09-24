@@ -1,5 +1,5 @@
 /**
- * RP2040 FreeRTOS Template - App #3
+ * RP2350 FreeRTOS Template - App #3
  * MCP9808 I2C temperature sensor driver
  *
  * @copyright 2024, Tony Smith (@smittytone)

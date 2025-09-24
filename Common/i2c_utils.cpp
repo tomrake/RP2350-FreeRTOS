@@ -1,5 +1,5 @@
 /**
- * RP2040 FreeRTOS Template - App #2
+ * RP2350 FreeRTOS Template - App #2
  * Generic I2C functions
  *
  * @copyright 2024, Tony Smith (@smittytone)

@@ -33,11 +33,11 @@ add_compile_definitions($<$<CONFIG:Debug>:DEBUG=1>)
 # Set env variable 'PICO_SDK_PATH' to the local Pico SDK
 # Comment out the set() if you have a global copy of the
 # SDK set and $PICO_SDK_PATH defined in your $PATH
-set(ENV{PICO_SDK_PATH} "${CMAKE_SOURCE_DIR}/pico-sdk")
+set(ENV{PICO_SDK_PATH} "/home/zzzap/.pico/pico-sdk")
 
 # Set flags and directory variables
 set(FREERTOS_CFG_DIRECTORY "${CMAKE_SOURCE_DIR}/Config")
-set(FREERTOS_SRC_DIRECTORY "${CMAKE_SOURCE_DIR}/FreeRTOS-Kernel")
+set(FREERTOS_SRC_DIRECTORY "/home/zzzap/.pico/pico-other/FreeRTOS-Kernel")
 
 # Include the Pico SDK
 include(pico_sdk_import.cmake)
